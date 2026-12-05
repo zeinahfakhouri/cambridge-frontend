@@ -1,0 +1,28 @@
+<section class="page-section">
+<h1>Accredited Trainers</h1>
+
+<div class="search-box">
+<input
+type="text"
+placeholder="Search trainer by name..."
+[value]="searchTerm"
+(input)="onSearchInput($event)"
+/>
+</div>
+
+@if (filteredTrainers.length > 0) {
+<div class="cards-grid">
+@for (trainer of filteredTrainers; track trainer.id) {
+<article class="card">
+<h2>{{ trainer.name }}</h2>
+<p><strong>Specialization:</strong> {{ trainer.specialization }}</p>
+<p><strong>Training Center:</strong> {{ trainer.centerName }}</p>
+<p><strong>Status:</strong> {{ trainer.accreditationStatus }}</p>
+<p><strong>Accreditation Date:</strong> {{ trainer.accreditationDate }}</p>
+</article>
+}
+</div>
+} @else {
+<p class="no-results">No accredited trainers match your search.</p>
+}
+</section>

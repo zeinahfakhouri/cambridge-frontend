@@ -1,1 +1,147 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: Arial, sans-serif;
+line-height: 1.5;
+color: darkslategray;
+background-color: whitesmoke;
+}
+
+.main-content {
+min-height: 75vh;
+padding: 24px 16px;
+max-width: 1100px;
+margin: 0 auto;
+}
+
+.navbar {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 12px;
+padding: 14px 24px;
+background-color: navy;
+color: white;
+}
+
+.navbar .brand {
+color: white;
+text-decoration: none;
+font-size: 1.25rem;
+font-weight: bold;
+}
+
+.nav-links {
+list-style: none;
+display: flex;
+flex-wrap: wrap;
+gap: 16px;
+}
+
+.nav-links a {
+color: gainsboro;
+text-decoration: none;
+padding: 6px 10px;
+border-radius: 4px;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+background-color: royalblue;
+color: white;
+}
+
+.home-hero {
+background-color: white;
+border: 1px solid gainsboro;
+border-radius: 8px;
+padding: 32px 24px;
+}
+
+.home-hero h1 {
+color: navy;
+margin-bottom: 10px;
+}
+
+.home-hero p {
+margin-bottom: 20px;
+}
+
+.hero-actions {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+}
+
+.btn-primary,
+.btn-secondary {
+display: inline-block;
+text-decoration: none;
+padding: 10px 16px;
+border-radius: 6px;
+font-weight: bold;
+}
+
+.btn-primary {
+background-color: navy;
+color: white;
+}
+
+.btn-secondary {
+background-color: gainsboro;
+color: navy;
+}
+
+.search-box {
+margin: 16px 0 24px;
+}
+
+.search-box input {
+width: 100%;
+max-width: 420px;
+padding: 10px 12px;
+border: 1px solid silver;
+border-radius: 6px;
+font-size: 1rem;
+}
+
+.cards-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+gap: 18px;
+}
+
+.card {
+background-color: white;
+border: 1px solid gainsboro;
+border-radius: 8px;
+padding: 16px;
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.card h2 {
+font-size: 1.15rem;
+color: navy;
+}
+
+.no-results,
+.not-found {
+padding: 20px;
+background-color: white;
+border: 1px solid gainsboro;
+border-radius: 8px;
+}
+
+.footer {
+text-align: center;
+padding: 16px;
+background-color: navy;
+color: white;
+}

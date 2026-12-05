@@ -1,0 +1,29 @@
+<section class="page-section">
+<h1> Accreditated Training Centers </h1>
+
+<div class="search-box">
+<input
+type="text"
+placeholder="Search training center by name..."
+[value]="searchTerm"
+(input)="onSearchInput($event)"
+/>
+</div>
+
+@if (filteredCenters.length > 0) {
+<div class="cards-grid">
+
+@for (center of filteredCenters; track center.id) {
+<article class="card">
+<h2>{{ center.name }}</h2>
+<p><strong>Location:</strong> {{ center.location }}</p>
+<p>{{ center.description }}</p>
+<p><strong>Status:</strong> {{ center.accreditationStatus }}</p>
+<p><strong>Accreditation Date:</strong> {{ center.accreditationDate }}</p>
+</article>
+}
+</div>
+} @else {
+<p class="no-results">No accredited training centers match your search.</p>
+}
+</section>

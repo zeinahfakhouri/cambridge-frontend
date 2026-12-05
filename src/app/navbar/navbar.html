@@ -1,0 +1,27 @@
+<nav class ="navbar">
+<a routerLink ="/" class ="brand">Cambridge</a>
+
+<ul class="nav-links">
+<li>
+<a
+routerLink="/"
+routerLinkActive="active"
+[routerLinkActiveOptions]="{ exact: true }"
+>
+Home
+</a>
+</li>
+
+<li>
+<a routerLink="/training-centers" routerLinkActive="active">
+Training Centers
+</a>
+</li>
+
+<li>
+<a routerLink="/trainers" routerLinkActive="active">
+Trainers
+</a>
+</li>
+</ul>
+</nav>
